@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "URL Checker",
+    "version": "0.1.0",
+    "description": "URL Checker",
+
+    "permissions": [
+        "alarms",
+        "storage",
+        "notifications"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "options_page": "options.html",
+    "background": {
+        "service_worker": "background.js"
+    },
+    "icons": {
+        "128": "icons/icon.png"
+    }
+}

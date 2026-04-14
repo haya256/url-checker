@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>URL Checker 設定</title>
+</head>
+<body>
+    <h2>URL Checker 設定</h2>
+    <label for="watchUrl">監視URL:</label><br>
+    <input type="url" id="watchUrl" size="50" placeholder="https://example.com/">
+    <br><br>
+    <label for="checkInterval">チェック間隔（分）:</label><br>
+    <input type="number" id="checkInterval" min="1" value="10">
+    <br><br>
+    <button id="save">保存</button>
+    <span id="status"></span>
+    <script src="options.js"></script>
+</body>
+</html>
